@@ -7,6 +7,7 @@ import {socialLink} from './objects/socialLink'
 import {voucher} from './documents/voucher'
 import {legalPage} from './documents/legalPage'
 import {redemption} from './documents/redemption'
+import {adminUser} from './documents/adminUser'
 
 import {siteSettings} from './singletons/siteSettings'
 import {homePage} from './singletons/homePage'
@@ -37,6 +38,7 @@ export const schemaTypes = [
   voucher,
   legalPage,
   redemption,
+  adminUser,
   siteSettings,
   homePage,
   catalogoPage,

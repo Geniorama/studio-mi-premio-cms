@@ -48,4 +48,6 @@ export const structure: StructureResolver = (S) =>
       S.documentTypeListItem('voucher').title('Vouchers / Ofertas'),
       S.documentTypeListItem('redemption').title('Redenciones'),
       S.documentTypeListItem('legalPage').title('Páginas legales'),
+      S.divider(),
+      S.documentTypeListItem('adminUser').title('Administradores del panel'),
     ])
